@@ -1,0 +1,170 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f5ef;
+  color: #24382c;
+}
+
+.site-header {
+  background: #234c37;
+  color: white;
+  padding: 2rem 1rem;
+}
+
+.header-inner {
+  max-width: 850px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  background: #c7e5a9;
+  color: #234c37;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.2rem;
+}
+
+.site-header p {
+  margin: 0.4rem 0 0;
+}
+
+.workspace {
+  max-width: 850px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.add-panel,
+.task-panel {
+  background: white;
+  border: 1px solid #d4e1d2;
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.input-row {
+  display: flex;
+  gap: 0.75rem;
+}
+
+input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.85rem;
+  border: 1px solid #91a695;
+  border-radius: 8px;
+  font: inherit;
+}
+
+button {
+  border: 0;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  background: #234c37;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #35674b;
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid #618d41;
+  outline-offset: 2px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.filters button {
+  background: #e3eedb;
+  color: #234c37;
+}
+
+.filters button[aria-pressed="true"] {
+  background: #234c37;
+  color: white;
+}
+
+#taskList {
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 0.75rem;
+  border: 1px solid #d4e1d2;
+  border-radius: 10px;
+}
+
+.task-title {
+  overflow-wrap: anywhere;
+}
+
+.badge {
+  background: #e3eedb;
+  border-radius: 20px;
+  padding: 0.3rem 0.7rem;
+  font-size: 0.85rem;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+#emptyMessage {
+  color: #526958;
+}
+
+@media (max-width: 500px) {
+  .input-row {
+    flex-direction: column;
+  }
+
+  .add-panel,
+  .task-panel {
+    padding: 1rem;
+  }
+}

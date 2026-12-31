@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mosslist — Task Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <span class="brand-mark">M</span>
+      <div>
+        <h1>Mosslist</h1>
+        <p>Your space to organize everyday tasks.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="workspace">
+
+    <section class="add-panel">
+      <h2>Add a task</h2>
+
+      <form id="taskForm">
+        <label for="title">Task title</label>
+
+        <div class="input-row">
+          <input
+            id="title"
+            type="text"
+            placeholder="Enter a task"
+            maxlength="100"
+            required
+          >
+
+          <button type="submit">Add</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="task-panel">
+      <h2>Task board</h2>
+
+      <div class="filters" aria-label="Filter tasks">
+        <button type="button" id="filter-all">All</button>
+        <button type="button" id="filter-todo">To do</button>
+        <button type="button" id="filter-progress">In progress</button>
+        <button type="button" id="filter-done">Done</button>
+      </div>
+
+      <ul id="taskList"></ul>
+
+      <p id="emptyMessage">No tasks to show yet.</p>
+    </section>
+
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
